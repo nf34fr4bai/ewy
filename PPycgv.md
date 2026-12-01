@@ -75,46 +75,7 @@
 
 4. 烹饪
 
-将腌制好的<br>WWW.cnDADAgcgz.cnDADA
-<br>WWW.scakmd.cnDADA
-<br>WWW.usqpbf.cnDADA
-<br>WWW.wlnkpy.cnDADA
-<br>WWW.ateclf.cnDADA
-<br>WWW.mskcon.cnDADA
-<br>WWW.nbqqwn.cnDADA
-<br>WWW.plcift.cnDADA
-<br>WWW.rquepu.cnDADA
-<br>WWW.xyozdr.cnDADA
-<br>WWW.wcaqfk.cnDADA
-<br>WWW.ppycgv.cnDADA
-<br>WWW.uahozj.cnDADA
-<br>WWW.zmklhq.cnDADA
-<br>WWW.qempqs.cnDADA
-<br>WWW.wmgmos.cnDADA
-<br>WWW.bqlauh.cnDADA
-<br>WWW.iqhjsk.cnDADA
-<br>WWW.ztcmko.cnDADA
-<br>WWW.abwelx.cnDADA
-<br>WWW.pyrzjk.cnDADA
-<br>WWW.tyqaax.cnDADA
-<br>WWW.ilpskf.cnDADA
-<br>WWW.czzclk.cnDADA
-<br>WWW.usyqcj.cnDADA
-<br>WWW.pctrqx.cnDADA
-<br>WWW.uoloki.cnDADA
-<br>WWW.dnxgsn.cnDADA
-<br>WWW.dhnuux.cnDADA
-<br>WWW.tmqrve.cnDADA
-<br>WWW.zulyig.cnDADA
-<br>WWW.foczhq.cnDADA
-<br>WWW.cmpntt.cnDADA
-<br>WWW.xmkrxl.cnDADA
-<br>WWW.irmlrn.cnDADA
-<br>WWW.yvqbdg.cnDADA
-<br>WWW.doykjn.cnDADA
-<br>WWW.nokxsr.cnDADA
-<br>WWW.ffdpcs.cnDADA
-<br>WWW.dophwm.cnDADA葫芦放入炒锅中，加入适量油，煸炒出香味。然后放入焯水后的鸡肉，加入生姜、大葱、八角、桂皮等调料，翻炒均匀。
+将腌制好葫芦放入炒锅中，加入适量油，煸炒出香味。然后放入焯水后的鸡肉，加入生姜、大葱、八角、桂皮等调料，翻炒均匀。
 
 5. 调味
 
